@@ -6,5 +6,5 @@ skapat ER diagram, kanske ska utvecklas i framtiden.
 Försökte även skapa sekvensdiagram vet inte om det är giltigt.
 
 22 Mars
-Gjorde klart projektbeskrivningen
+Gjorde klart projektbeskrivningen.
 påbörjade smått en main sida.
