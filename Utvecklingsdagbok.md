@@ -8,3 +8,6 @@ Försökte även skapa sekvensdiagram vet inte om det är giltigt.
 22 Mars
 Gjorde klart projektbeskrivningen.
 påbörjade smått en main sida.
+
+29 Mars
+fortsatt på main sidan.
