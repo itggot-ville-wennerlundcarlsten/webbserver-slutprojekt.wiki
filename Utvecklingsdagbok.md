@@ -11,3 +11,6 @@ påbörjade smått en main sida.
 
 29 Mars
 fortsatt på main sidan.
+
+19 April
+håller på att fixa ett inloggning och session 'system'.
