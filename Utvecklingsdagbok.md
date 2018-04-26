@@ -14,3 +14,7 @@ fortsatt på main sidan.
 
 19 April
 håller på att fixa ett inloggning och session 'system'.
+
+26 April
+klar med inloggning system.
+börjat lägga till funktionen att ha en shoppingkorg, med olika produkter i.
