@@ -18,3 +18,9 @@ håller på att fixa ett inloggning och session 'system'.
 26 April
 klar med inloggning system.
 börjat lägga till funktionen att ha en shoppingkorg, med olika produkter i.
+
+28 April
+Klar med funktionen att lägga till produkter i shoppingkorg och även kunna beställa dem.
+
+29 April
+börjat lägga till en funktion att ta betalt för beställningar och sedan kunna avbeställa dem.
